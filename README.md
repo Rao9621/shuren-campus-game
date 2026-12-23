@@ -51,7 +51,9 @@ npm run dev
 - **本地 Ollama**：确认本机已运行 Ollama（如 `ollama pull qwen2.5:7b`），若遇跨域限制请设置 `OLLAMA_ORIGINS=*` 后重启 Ollama。
 - **云端大模型 API**：内置 DeepSeek、通义千问、硅基流动预设，填入 API Key 并点击「测试连接」即可使用。
 
-## 五、团队分工
+## 五、项目仓库与团队分工
+
+- **Gitee 仓库地址**：[https://gitee.com/Rao9621/shuren-campus-game](https://gitee.com/Rao9621/shuren-campus-game)
 
 | 成员 | 学号 | 主要分工 | Git 提交 |
 | :--- | :--- | :--- | :--- |
